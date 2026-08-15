@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+    background-color: hsl(217, 54%, 11%);
+}
+
+main {
+    max-width: 1440px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 250px;
+    margin: 0 auto;
+    background-color: hsl(216, 50%, 16%);
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.container img {
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.container h1 {
+    color: hsl(0, 0%, 100%);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.container p {
+    color: hsl(215, 51%, 70%);
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.card-fund {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid hsl(215, 40%, 29%);
+    padding-bottom: 15px;
+}
+
+.card-fund div {
+    display: flex;
+    gap: 5px;
+    font-size: 10px;
+    color: hsl(178, 100%, 50%);
+}
+
+.card-fund img {
+    width: 12%;
+    object-position:center ;
+    object-fit: cover;
+}
+
+.card-fund span {
+    display: flex;
+    gap: 5px;
+    font-size: 10px;
+    color: hsl(215, 51%, 70%);
+}
+
+.last-content {
+   display: flex; 
+   margin-top: 15px;
+   gap: 10px;
+}
+
+.last-content img {
+    width: 20px;
+}
+
+.last-content span {
+    font-size: 11px;
+    color: hsl(215, 51%, 70%);
+    margin-top: 5px;
+}
+
+.last-content strong {
+    color: hsl(0, 0%, 100%);
+    font-size: 11px;
+}
+
+.container h1:hover {
+    color: hsl(178, 100%, 50%);
+    cursor: pointer;
+}
+
+.last-content strong:hover {
+    color: hsl(178, 100%, 50%);
+    cursor: pointer;
+}
+
+.container img:hover {
+    background-image: ;
+    cursor: pointer;
+}
